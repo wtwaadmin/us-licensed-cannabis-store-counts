@@ -1,0 +1,38 @@
+state_code,state,store_listings,adult_use,medical_only,both_programs,list_retrieved,directory_page
+CA,California,1395,136,94,1165,2026-12-10,https://wherestheweedat.com/california
+CO,Colorado,934,669,265,0,2026-12-10,https://wherestheweedat.com/colorado
+MI,Michigan,927,848,79,0,2026-12-10,https://wherestheweedat.com/michigan
+NY,New York,882,871,0,11,2026-12-10,https://wherestheweedat.com/new-york
+FL,Florida,799,0,799,0,2026-12-10,https://wherestheweedat.com/florida
+OR,Oregon,750,750,0,0,2026-12-10,https://wherestheweedat.com/oregon
+WA,Washington,482,200,0,282,2026-12-10,https://wherestheweedat.com/washington
+MA,Massachusetts,455,455,0,0,2026-12-10,https://wherestheweedat.com/massachusetts
+NJ,New Jersey,381,326,55,0,2026-12-10,https://wherestheweedat.com/new-jersey
+IL,Illinois,290,290,0,0,2026-12-10,https://wherestheweedat.com/illinois
+MN,Minnesota,252,190,0,62,2026-11-14,https://wherestheweedat.com/minnesota
+OH,Ohio,233,0,0,233,2026-12-10,https://wherestheweedat.com/ohio
+MO,Missouri,226,0,0,226,2026-12-10,https://wherestheweedat.com/missouri
+PA,Pennsylvania,203,0,203,0,2026-12-10,https://wherestheweedat.com/pennsylvania
+AK,Alaska,202,202,0,0,2026-11-14,https://wherestheweedat.com/alaska
+MS,Mississippi,190,0,190,0,2026-12-10,https://wherestheweedat.com/mississippi
+ME,Maine,183,183,0,0,2026-12-10,https://wherestheweedat.com/maine
+AZ,Arizona,172,36,3,133,2026-11-14,https://wherestheweedat.com/arizona
+NM,New Mexico,140,0,0,140,2026-11-15,https://wherestheweedat.com/new-mexico
+MD,Maryland,131,0,0,131,2026-12-10,https://wherestheweedat.com/maryland
+NV,Nevada,105,105,0,0,2026-12-10,https://wherestheweedat.com/nevada
+MT,Montana,87,86,1,0,2026-12-10,https://wherestheweedat.com/montana
+CT,Connecticut,74,24,0,50,2026-12-10,https://wherestheweedat.com/connecticut
+DC,District of Columbia,72,0,72,0,2026-12-10,https://wherestheweedat.com/district-of-columbia
+WV,West Virginia,65,0,65,0,2026-12-10,https://wherestheweedat.com/west-virginia
+LA,Louisiana,29,0,29,0,2026-11-14,https://wherestheweedat.com/louisiana
+KY,Kentucky,28,0,28,0,2026-12-10,https://wherestheweedat.com/kentucky
+VA,Virginia,25,0,25,0,2026-12-10,https://wherestheweedat.com/virginia
+HI,Hawaii,24,0,24,0,2026-12-10,https://wherestheweedat.com/hawaii
+GA,Georgia,22,0,22,0,2026-11-14,https://wherestheweedat.com/georgia
+VT,Vermont,18,18,0,0,2026-12-10,https://wherestheweedat.com/vermont
+UT,Utah,16,0,16,0,2026-12-10,https://wherestheweedat.com/utah
+DE,Delaware,14,0,0,14,2026-12-10,https://wherestheweedat.com/delaware
+RI,Rhode Island,9,0,0,9,2026-11-12,https://wherestheweedat.com/rhode-island
+ND,North Dakota,8,0,8,0,2026-12-10,https://wherestheweedat.com/north-dakota
+AL,Alabama,5,0,5,0,2026-12-10,https://wherestheweedat.com/alabama
+IA,Iowa,5,0,5,0,2026-11-14,https://wherestheweedat.com/iowa
